@@ -1,2 +1,2 @@
-# set-up-sf-payments-part-1
-Set Up Salesforce Payments Part 1
+# Set Up Salesforce Payments Part 1
+This repository supplements the partner technical enablement activity: Set Up Salesforce Payments Part 1
